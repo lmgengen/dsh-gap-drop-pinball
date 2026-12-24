@@ -1,0 +1,45 @@
+{
+  "name": "dsh-gap-drop-pinball",
+  "version": "0.28.0",
+  "private": true,
+  "description": "弹珠街机：蓄力发射、重力下落、穿过 11 排等边三角点阵隔圆并落入底部 12 个均匀间隙的物理小游戏；发射槽隔墙加厚为 0.9d 并带倒角，顶部左右圆角同半径，最下排隔圆下方有隔板与入缝吸附。DeepSeek Harness 悬浮插件。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "pinball",
+    "physics",
+    "canvas-game"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "icon": "./icon.svg"
+}
